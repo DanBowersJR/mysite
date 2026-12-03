@@ -31,7 +31,7 @@
 <meta property="og:url" content="https://danbowersjr.github.io/mysite/blogs/ethical-survey/">
 	<meta property="og:site_name" content="Daniel Bowers">
 	<meta property="og:title" content="The Hidden Risks of Anonymous Student Surveys">
-	<meta property="og:description" content="An examination of privacy, anonymity, and ethical responsibilities in student surveys.">
+	<meta property="og:description" content="An examination of privacy, anonymity, bias, and ethical responsibilities in student surveys.">
 	<meta property="og:locale" content="en_us">
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="blogs">
@@ -44,7 +44,7 @@
 
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="The Hidden Risks of Anonymous Student Surveys">
-	<meta name="twitter:description" content="An examination of privacy, anonymity, and ethical responsibilities in student surveys.">
+	<meta name="twitter:description" content="An examination of privacy, anonymity, bias, and ethical responsibilities in student surveys.">
 
 
 
@@ -112,7 +112,7 @@
 
 
 
-<meta name="description" content="An examination of privacy, anonymity, and ethical responsibilities in student surveys.">
+<meta name="description" content="An examination of privacy, anonymity, bias, and ethical responsibilities in student surveys.">
 <link rel="stylesheet" href="/mysite/css/single.css">
 
 
@@ -323,17 +323,108 @@ The Hidden Risks of Anonymous Student Surveys | Daniel Bowers
           </div>
           
           <article class="page-content  p-2">
-          <h1 id="the-hidden-risks-of-anonymous-student-surveys">The Hidden Risks of Anonymous Student Surveys</h1>
-<h2 id="introduction">Introduction</h2>
+          <h2 id="introduction">Introduction</h2>
 <p>Student surveys are important tools for improving education. They allow institutions to collect feedback and identify courses that may need improvement. However, collecting this information raises ethical concerns, particularly when students are promised anonymity.</p>
-<p>In this assignment, I will examine a student survey that requires participants to log in using their usernames and passwords while claiming that their responses are anonymous.</p>
-<h2 id="ethical-concerns">Ethical Concerns</h2>
+<p>In this scenario, students are asked to complete a ten-question survey after finishing a course. The survey is available online for a limited period and requires students to log in using their organizational usernames and passwords. Students are asked to identify their course but are not required to provide their names. The institution also states that the survey and its responses will remain anonymous.</p>
+<p>Executive management intends to use the results to determine which courses require redesigning or updating. As the data analyst assigned to this task, I would have a professional and ethical responsibility to examine not only the results but also how the information was collected, processed, and interpreted.</p>
+<h2 id="1-ethical-issues-in-the-survey-design">1. Ethical Issues in the Survey Design</h2>
+<h3 id="privacy-and-anonymity">Privacy and Anonymity</h3>
 <p>One major concern is privacy. Even though the survey does not ask students for their names, requiring them to log in could potentially allow their responses to be linked to their identities.</p>
-<p>This raises questions about transparency, informed consent, confidentiality, and data protection.</p>
-<h2 id="recommendations">Recommendations</h2>
-<p>Educational institutions should clearly explain what information is collected, how it is stored, and who can access it. They should also ensure that survey responses cannot be traced back to individual students if anonymity is promised.</p>
+<p>There is an important distinction between anonymity and confidentiality. Anonymous information cannot reasonably be linked back to an individual, whereas confidential information may contain identifying details that are protected from unauthorized access.</p>
+<p>Requiring authentication does not necessarily mean that the responses are identifiable. However, the institution must ensure that authentication records are separated from survey responses before making promises of anonymity.</p>
+<p>As a software development graduate, I understand that a system can collect information in the background that is not necessarily visible to the user. Account identifiers, timestamps, and other technical information could potentially be recorded without the student&rsquo;s knowledge.</p>
+<h3 id="transparency-and-informed-consent">Transparency and Informed Consent</h3>
+<p>Students should understand what information is collected, why it is collected, how it is stored, and who can access it.</p>
+<p>If students believe their responses are anonymous when administrators can potentially identify them, they cannot make a fully informed decision about participating.</p>
+<p>This raises ethical concerns involving transparency and informed consent. An educational institution should communicate honestly with its students rather than making assurances that its technical systems may not support.</p>
+<h3 id="ethical-issues-with-the-sample-question">Ethical Issues With the Sample Question</h3>
+<p>The first question asks students to rate their agreement with the following statement:</p>
+<blockquote>
+<p>This course met all of the course objectives.</p>
+</blockquote>
+<p>Students must select a number between zero and ten, ranging from strongly disagree to strongly agree.</p>
+<p>One problem with this question is that it combines multiple course objectives into a single rating. A student may believe that some objectives were achieved while others were not.</p>
+<p>For example, a database course might successfully teach SQL queries but provide insufficient instruction in database administration. A single numerical rating would not clearly communicate which objectives require improvement.</p>
+<p>Another concern is that students may interpret the numerical scale differently. What one student considers a seven, another might consider a five.</p>
+<p>The question also does not provide an option for students who are unsure or unfamiliar with the course objectives.</p>
+<p>These issues affect data quality and could prevent management from obtaining meaningful and actionable insights.</p>
+<h2 id="2-additional-ethical-issues">2. Additional Ethical Issues</h2>
+<h3 id="sampling-bias-and-accessibility">Sampling Bias and Accessibility</h3>
+<p>The survey is only available for a limited period. Students experiencing technical difficulties, internet outages, employment responsibilities, disabilities, or family commitments may not have an equal opportunity to participate.</p>
+<p>This introduces the possibility of selection bias and nonresponse bias. The students who complete the survey may not accurately represent the entire student population.</p>
+<p>For example, students experiencing unreliable internet access might be unable to complete the survey. Management could consequently overlook technical accessibility problems because the students most affected by those problems were unable to provide feedback.</p>
+<p>An ethical data analyst must consider whose experiences are missing from the dataset, rather than automatically assuming that the available information represents everyone.</p>
+<h3 id="response-bias">Response Bias</h3>
+<p>Students who suspect that their identities can be discovered may provide more positive responses than they genuinely believe.</p>
+<p>They might fear that criticizing an instructor or course could negatively affect their academic experience.</p>
+<p>This creates response bias and could lead management to believe that courses are performing better than they actually are.</p>
+<p>Even if the institution has no intention of identifying students, the perception that identification is possible can influence their responses.</p>
+<h3 id="data-security-and-re-identification">Data Security and Re-identification</h3>
+<p>Survey responses must be protected against unauthorized access, accidental disclosure, and inappropriate use.</p>
+<p>Removing names alone does not guarantee anonymity. Individuals may sometimes be identified through combinations of information.</p>
+<p>For example, if a particular course contains very few students, administrators might be able to associate specific responses with individual participants.</p>
+<p>Other information, such as timestamps, IP addresses, and authentication records, could potentially contribute to re-identification.</p>
+<p>Data minimization is an important ethical principle in this situation. The institution should collect only the information necessary to accomplish the stated purpose of the survey.</p>
+<h3 id="misinterpretation-of-survey-results">Misinterpretation of Survey Results</h3>
+<p>Executive management might incorrectly assume that a low average rating means that a course requires a complete redesign.</p>
+<p>However, student dissatisfaction could result from technical difficulties, unclear instructions, accessibility barriers, or insufficient learning resources rather than the course material itself.</p>
+<p>Making important decisions without investigating these factors could unfairly affect instructors and students.</p>
+<p>Ethical data analysis requires fairness, accuracy, and an understanding of the limitations of the available evidence.</p>
+<h2 id="3-recommendations-to-executive-management">3. Recommendations to Executive Management</h2>
+<h3 id="separate-authentication-from-survey-responses">Separate Authentication From Survey Responses</h3>
+<p>My first recommendation would be to separate the authentication system from the survey database.</p>
+<p>The institution could verify that a student is eligible to participate without storing their identity alongside their answers.</p>
+<p>One possible solution would involve issuing a single-use survey token after authentication. The system would need to be designed so that the token could not subsequently be used to identify the participant.</p>
+<p>The effectiveness of this approach should be independently verified before the institution promises complete anonymity.</p>
+<h3 id="improve-transparency-and-informed-consent">Improve Transparency and Informed Consent</h3>
+<p>Students should receive a clear explanation of:</p>
+<ul>
+<li>What information is collected.</li>
+<li>Why the information is required.</li>
+<li>Whether responses are anonymous or confidential.</li>
+<li>Who can access the information.</li>
+<li>How long the information will be retained.</li>
+<li>How management intends to use the results.</li>
+</ul>
+<p>This information should be presented in language that students can easily understand before agreeing to participate.</p>
+<h3 id="improve-the-survey-questions">Improve the Survey Questions</h3>
+<p>Instead of asking whether all course objectives were achieved, I would recommend evaluating each major course objective separately.</p>
+<p>This would allow management to identify specific strengths and weaknesses within a course.</p>
+<p>Students should also be provided with an option such as &ldquo;Not applicable&rdquo; or &ldquo;Unsure&rdquo; when they cannot provide an accurate response.</p>
+<p>Optional written feedback could provide additional context, although students should be advised not to include personally identifying information.</p>
+<p>Survey questions should be tested before distribution to ensure that their wording is clear, neutral, and accessible.</p>
+<h3 id="improve-accessibility-and-participation">Improve Accessibility and Participation</h3>
+<p>The institution should provide students with a reasonable amount of time to complete the survey.</p>
+<p>The survey should also be accessible through different devices and compatible with assistive technologies.</p>
+<p>Reminders could encourage participation without pressuring students to respond.</p>
+<p>When presenting the results, I would include participation rates and explain any potential limitations caused by missing or incomplete responses.</p>
+<h3 id="establish-responsible-data-governance">Establish Responsible Data Governance</h3>
+<p>Access to individual survey responses should be restricted to authorized personnel.</p>
+<p>Executive management should generally receive aggregated results rather than individual records.</p>
+<p>Results from very small groups should be handled carefully to reduce the possibility of identifying individual students.</p>
+<p>The organization should also establish a data retention policy that determines how long survey information is retained and when it should be securely deleted.</p>
+<p>These recommendations support accountability, confidentiality, data protection, and responsible data governance.</p>
+<h2 id="4-what-if-management-rejects-my-recommendations">4. What If Management Rejects My Recommendations?</h2>
+<p>One of the most challenging situations for a data analyst occurs when executive management refuses to acknowledge potential ethical problems.</p>
+<p>If management rejected my recommendations and insisted that the survey contained no ethical issues, I would first document my concerns professionally.</p>
+<p>This documentation would explain the identified risks, their potential consequences, and the reasons behind my recommendations.</p>
+<p>I would then request a technical review of the survey system to determine whether the institution&rsquo;s promise of anonymity could be supported by evidence.</p>
+<p>Rather than relying on assumptions, I would attempt to demonstrate how the identified risks could affect both student privacy and the reliability of the results.</p>
+<p>If the concerns remained unresolved, I would consider raising the matter through appropriate internal channels, such as a privacy officer, an ethics committee, or another designated authority.</p>
+<p>If I were required to analyze the existing survey results, I would clearly communicate the limitations of the data. I would explain the possibility of sampling bias, response bias, and measurement problems.</p>
+<p>I would avoid presenting potentially incomplete or misleading information as definitive evidence.</p>
+<p>If proceeding with the assignment required me to misrepresent the results, compromise student privacy, or participate in unethical practices, I would request that the activity be reconsidered and decline to participate in the unethical aspects of the work.</p>
+<p>Professional integrity means recognizing that ethical responsibility does not disappear simply because a decision was made by someone in a position of authority.</p>
 <h2 id="conclusion">Conclusion</h2>
 <p>Data analysts have a responsibility to protect participants and ensure that collected information is used ethically. Maintaining trust is just as important as obtaining useful data.</p>
+<p>This scenario demonstrates how an apparently straightforward student survey can raise significant ethical concerns involving privacy, anonymity, confidentiality, transparency, informed consent, bias, fairness, accountability, and data governance.</p>
+<p>From a technical perspective, collecting and processing survey responses may be relatively straightforward. The greater challenge is ensuring that the information genuinely represents the experiences of the people providing it.</p>
+<p>As a software development graduate and current data analysis student, I believe that the quality of a dataset depends not only on the accuracy of its values but also on the ethical integrity of the process used to obtain them.</p>
+<p>An educational institution cannot effectively improve its courses if students are uncomfortable providing honest feedback.</p>
+<p>By protecting student privacy, improving survey design, increasing accessibility, and acknowledging the limitations of the results, management can make more informed and responsible decisions.</p>
+<p>Ethical data analysis should not be considered an obstacle to organizational improvement. Instead, it should be recognized as part of the foundation upon which meaningful and sustainable improvement depends.</p>
+<h2 id="reference">Reference</h2>
+<p>Martens, D. (2022). <em>Data Science Ethics: Concepts, Techniques, and Cautionary Tales</em>. Oxford University Press.</p>
 
           </article>
         </div>
@@ -349,9 +440,33 @@ The Hidden Risks of Anonymous Student Surveys | Daniel Bowers
                 <nav id="TableOfContents">
   <ul>
     <li><a href="#introduction">Introduction</a></li>
-    <li><a href="#ethical-concerns">Ethical Concerns</a></li>
-    <li><a href="#recommendations">Recommendations</a></li>
+    <li><a href="#1-ethical-issues-in-the-survey-design">1. Ethical Issues in the Survey Design</a>
+      <ul>
+        <li><a href="#privacy-and-anonymity">Privacy and Anonymity</a></li>
+        <li><a href="#transparency-and-informed-consent">Transparency and Informed Consent</a></li>
+        <li><a href="#ethical-issues-with-the-sample-question">Ethical Issues With the Sample Question</a></li>
+      </ul>
+    </li>
+    <li><a href="#2-additional-ethical-issues">2. Additional Ethical Issues</a>
+      <ul>
+        <li><a href="#sampling-bias-and-accessibility">Sampling Bias and Accessibility</a></li>
+        <li><a href="#response-bias">Response Bias</a></li>
+        <li><a href="#data-security-and-re-identification">Data Security and Re-identification</a></li>
+        <li><a href="#misinterpretation-of-survey-results">Misinterpretation of Survey Results</a></li>
+      </ul>
+    </li>
+    <li><a href="#3-recommendations-to-executive-management">3. Recommendations to Executive Management</a>
+      <ul>
+        <li><a href="#separate-authentication-from-survey-responses">Separate Authentication From Survey Responses</a></li>
+        <li><a href="#improve-transparency-and-informed-consent">Improve Transparency and Informed Consent</a></li>
+        <li><a href="#improve-the-survey-questions">Improve the Survey Questions</a></li>
+        <li><a href="#improve-accessibility-and-participation">Improve Accessibility and Participation</a></li>
+        <li><a href="#establish-responsible-data-governance">Establish Responsible Data Governance</a></li>
+      </ul>
+    </li>
+    <li><a href="#4-what-if-management-rejects-my-recommendations">4. What If Management Rejects My Recommendations?</a></li>
     <li><a href="#conclusion">Conclusion</a></li>
+    <li><a href="#reference">Reference</a></li>
   </ul>
 </nav>
               </div>
@@ -385,7 +500,7 @@ The Hidden Risks of Anonymous Student Surveys | Daniel Bowers
             <div class="social-content">
               <ul class="list-inline">
                 <li class="list-inline-item text-center">
-                  <a target="_blank" href="https://www.linkedin.com/feed/?shareActive=true&text=An%20examination%20of%20privacy%2c%20anonymity%2c%20and%20ethical%20responsibilities%20in%20student%20surveys. https%3a%2f%2fdanbowersjr.github.io%2fmysite%2fblogs%2fethical-survey%2f">
+                  <a target="_blank" href="https://www.linkedin.com/feed/?shareActive=true&text=An%20examination%20of%20privacy%2c%20anonymity%2c%20bias%2c%20and%20ethical%20responsibilities%20in%20student%20surveys. https%3a%2f%2fdanbowersjr.github.io%2fmysite%2fblogs%2fethical-survey%2f">
                     <i class="fab fa-linkedin"></i>
                   </a>
                 </li>
@@ -483,13 +598,33 @@ The Hidden Risks of Anonymous Student Surveys | Daniel Bowers
             <div class="card h-100">
                 
                 <div class="card-body bg-transparent p-3 shadow-sm">
+                    <a href="/mysite/blogs/ai-bias/" class="primary-font card-title">
+                        <h5 class="card-title bg-transparent" title="AI Bias: Can We Really Trust Algorithms to Make Fair Decisions?">AI Bias: Can We Really …</h5>
+                    </a>
+                    <div class="card-text secondary-font">
+                        <p><h2 id="introduction">Introduction</h2>
+<p>Artificial intelligence is becoming part of everyday life. AI systems can help organizations analyze data, make predictions, and make decisions faster than humans. However, these systems can also make unfair decisions when the data used to train them contains bias.</p>
+<p>Artificial …</p></p>
+                    </div>
+                </div>
+                <div class="mt-auto card-footer">
+                    <span class="float-start">December 3, 2026</span>
+                    <a href="/mysite/blogs/ai-bias/" class="float-end btn btn-outline-info btn-sm">Read</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-6 pt-2">
+            <div class="card h-100">
+                
+                <div class="card-body bg-transparent p-3 shadow-sm">
                     <a href="/mysite/blogs/ethical-survey/" class="primary-font card-title">
                         <h5 class="card-title bg-transparent" title="The Hidden Risks of Anonymous Student Surveys">The Hidden Risks of …</h5>
                     </a>
                     <div class="card-text secondary-font">
-                        <p><h1 id="the-hidden-risks-of-anonymous-student-surveys">The Hidden Risks of Anonymous Student Surveys</h1>
-<h2 id="introduction">Introduction</h2>
-<p>Student surveys are important tools for improving education. They allow institutions to collect feedback and identify courses that may need improvement. However, collecting this information raises ethical concerns, particularly when students …</p></p>
+                        <p><h2 id="introduction">Introduction</h2>
+<p>Student surveys are important tools for improving education. They allow institutions to collect feedback and identify courses that may need improvement. However, collecting this information raises ethical concerns, particularly when students are promised anonymity.</p>
+<p>In this scenario, …</p></p>
                     </div>
                 </div>
                 <div class="mt-auto card-footer">
@@ -523,31 +658,6 @@ The Hidden Risks of Anonymous Student Surveys | Daniel Bowers
                 <div class="mt-auto card-footer">
                     <span class="float-start">December 9, 2022</span>
                     <a href="/mysite/blogs/math/" class="float-end btn btn-outline-info btn-sm">Read</a>
-                </div>
-            </div>
-        </div>
-        
-        <div class="col-lg-4 col-md-6 pt-2">
-            <div class="card h-100">
-                
-                <div class="card-header">
-                    <a href="/mysite/blogs/markdown-syntax/">
-                        <img src="/images/post.jpg" class="card-img-top" alt="Markdown Syntax">
-                    </a>
-                </div>
-                
-                <div class="card-body bg-transparent p-3 shadow-sm">
-                    <a href="/mysite/blogs/markdown-syntax/" class="primary-font card-title">
-                        <h5 class="card-title bg-transparent" title="Markdown Syntax">Markdown Syntax</h5>
-                    </a>
-                    <div class="card-text secondary-font">
-                        <p><h2 id="paragraph">Paragraph</h2>
-<p>Xerum, quo qui aut unt expliquam qui dolut labo. Aque venitatiusda cum, voluptionse latur sitiae dolessi aut parist aut dollo enim qui voluptate ma dolestendit peritin re plis aut quas inctum laceat est volestemque commosa as cus endigna tectur, offic to cor sequas etum rerum idem sintibus …</p></p>
-                    </div>
-                </div>
-                <div class="mt-auto card-footer">
-                    <span class="float-start">April 3, 2021</span>
-                    <a href="/mysite/blogs/markdown-syntax/" class="float-end btn btn-outline-info btn-sm">Read</a>
                 </div>
             </div>
         </div>

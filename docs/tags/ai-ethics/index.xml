@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>AI Ethics on Daniel Bowers</title>
+		<link>https://danbowersjr.github.io/mysite/tags/ai-ethics/</link>
+		<description>Recent content in AI Ethics on Daniel Bowers</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://danbowersjr.github.io/mysite/tags/ai-ethics/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AI Bias: Can We Really Trust Algorithms to Make Fair Decisions?</title>
+				<link>https://danbowersjr.github.io/mysite/blogs/ai-bias/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://danbowersjr.github.io/mysite/blogs/ai-bias/</guid>
+				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Artificial intelligence is becoming part of everyday life. AI systems can help organizations analyze data, make predictions, and make decisions faster than humans. However, these systems can also make unfair decisions when the data used to train them contains bias.&lt;/p&gt;&#xA;&lt;p&gt;Artificial intelligence is often presented as a technology that can eliminate human error and improve decision-making. However, an algorithm is not automatically fair simply because it relies on mathematics and computer programming.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

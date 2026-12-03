@@ -2,11 +2,29 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://danbowersjr.github.io/mysite/blogs/ai-bias/</loc>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://danbowersjr.github.io/mysite/tags/ai-ethics/</loc>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://danbowersjr.github.io/mysite/tags/ai-governance/</loc>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://danbowersjr.github.io/mysite/tags/algorithmic-bias/</loc>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://danbowersjr.github.io/mysite/blogs/</loc>
-    <lastmod>2026-10-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://danbowersjr.github.io/mysite/</loc>
-    <lastmod>2026-10-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://danbowersjr.github.io/mysite/tags/fairness/</loc>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://danbowersjr.github.io/mysite/tags/</loc>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://danbowersjr.github.io/mysite/tags/data-ethics/</loc>
     <lastmod>2026-10-26T00:00:00+00:00</lastmod>
@@ -15,9 +33,6 @@
     <lastmod>2026-10-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://danbowersjr.github.io/mysite/tags/student-surveys/</loc>
-    <lastmod>2026-10-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://danbowersjr.github.io/mysite/tags/</loc>
     <lastmod>2026-10-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://danbowersjr.github.io/mysite/blogs/ethical-survey/</loc>
