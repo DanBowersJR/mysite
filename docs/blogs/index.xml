@@ -21,6 +21,13 @@
 				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Artificial intelligence is becoming part of everyday life. AI systems can help organizations analyze data, make predictions, and make decisions faster than humans. However, these systems can also make unfair decisions when the data used to train them contains bias.&lt;/p&gt;&#xA;&lt;p&gt;Artificial intelligence is often presented as a technology that can eliminate human error and improve decision-making. However, an algorithm is not automatically fair simply because it relies on mathematics and computer programming.&lt;/p&gt;</description>
 			</item>
 			<item>
+				<title>Inside the Black Box: Why Transparency Matters in Artificial Intelligence</title>
+				<link>https://danbowersjr.github.io/mysite/blogs/ai-transparency/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://danbowersjr.github.io/mysite/blogs/ai-transparency/</guid>
+				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Artificial intelligence is increasingly influencing how organizations communicate with customers, evaluate information, and make important decisions. These technologies offer significant opportunities to improve efficiency and solve complex problems. However, they also introduce ethical challenges that cannot be addressed through technical performance alone.&lt;/p&gt;&#xA;&lt;p&gt;One of these challenges is transparency. When an intelligent system produces a recommendation or communicates information, how can individuals determine whether its output is reliable? More importantly, who should accept responsibility when that information is incorrect?&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>The Hidden Risks of Anonymous Student Surveys</title>
 				<link>https://danbowersjr.github.io/mysite/blogs/ethical-survey/</link>
 				<pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>

@@ -14,6 +14,13 @@
 		
 			<atom:link href="https://danbowersjr.github.io/mysite/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Accountability</title>
+				<link>https://danbowersjr.github.io/mysite/tags/accountability/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://danbowersjr.github.io/mysite/tags/accountability/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>AI Ethics</title>
 				<link>https://danbowersjr.github.io/mysite/tags/ai-ethics/</link>
 				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
@@ -35,10 +42,24 @@
 				<description></description>
 			</item>
 			<item>
+				<title>Explainability</title>
+				<link>https://danbowersjr.github.io/mysite/tags/explainability/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://danbowersjr.github.io/mysite/tags/explainability/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Fairness</title>
 				<link>https://danbowersjr.github.io/mysite/tags/fairness/</link>
 				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://danbowersjr.github.io/mysite/tags/fairness/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Transparency</title>
+				<link>https://danbowersjr.github.io/mysite/tags/transparency/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://danbowersjr.github.io/mysite/tags/transparency/</guid>
 				<description></description>
 			</item>
 			<item>
