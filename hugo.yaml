@@ -573,7 +573,7 @@ params:
     button:
       enable: true
       name: "Resume"
-      url: "#"
+      url: "/mysite/resume.pdf"
       download: false
       newPage: true
     socialLinks:
