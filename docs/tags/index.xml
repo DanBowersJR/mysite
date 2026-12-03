@@ -70,24 +70,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Example</title>
-				<link>https://danbowersjr.github.io/mysite/tags/example/</link>
-				<pubDate>Fri, 09 Dec 2022 19:53:33 +0530</pubDate>
-				<guid>https://danbowersjr.github.io/mysite/tags/example/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Exemple</title>
 				<link>https://danbowersjr.github.io/mysite/tags/exemple/</link>
 				<pubDate>Fri, 09 Dec 2022 19:53:33 +0530</pubDate>
 				<guid>https://danbowersjr.github.io/mysite/tags/exemple/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Markdown Syntax</title>
-				<link>https://danbowersjr.github.io/mysite/tags/markdown-syntax/</link>
-				<pubDate>Fri, 09 Dec 2022 19:53:33 +0530</pubDate>
-				<guid>https://danbowersjr.github.io/mysite/tags/markdown-syntax/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -126,20 +112,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Sample</title>
-				<link>https://danbowersjr.github.io/mysite/tags/sample/</link>
-				<pubDate>Sat, 03 Apr 2021 23:29:21 +0530</pubDate>
-				<guid>https://danbowersjr.github.io/mysite/tags/sample/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Emoji Support</title>
-				<link>https://danbowersjr.github.io/mysite/tags/emoji-support/</link>
-				<pubDate>Sat, 03 Apr 2021 22:53:58 +0530</pubDate>
-				<guid>https://danbowersjr.github.io/mysite/tags/emoji-support/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Soporte De Emoji</title>
 				<link>https://danbowersjr.github.io/mysite/tags/soporte-de-emoji/</link>
 				<pubDate>Sat, 03 Apr 2021 22:53:58 +0530</pubDate>
@@ -151,13 +123,6 @@
 				<link>https://danbowersjr.github.io/mysite/tags/support-des-emoji/</link>
 				<pubDate>Sat, 03 Apr 2021 22:53:58 +0530</pubDate>
 				<guid>https://danbowersjr.github.io/mysite/tags/support-des-emoji/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Placeholder Text</title>
-				<link>https://danbowersjr.github.io/mysite/tags/placeholder-text/</link>
-				<pubDate>Sat, 03 Apr 2021 22:41:10 +0530</pubDate>
-				<guid>https://danbowersjr.github.io/mysite/tags/placeholder-text/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -186,13 +151,6 @@
 				<link>https://danbowersjr.github.io/mysite/tags/contenu-enrichi/</link>
 				<pubDate>Sat, 03 Apr 2021 19:53:33 +0530</pubDate>
 				<guid>https://danbowersjr.github.io/mysite/tags/contenu-enrichi/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Rich Content</title>
-				<link>https://danbowersjr.github.io/mysite/tags/rich-content/</link>
-				<pubDate>Sat, 03 Apr 2021 19:53:33 +0530</pubDate>
-				<guid>https://danbowersjr.github.io/mysite/tags/rich-content/</guid>
 				<description></description>
 			</item>
 	</channel>

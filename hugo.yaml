@@ -464,10 +464,10 @@ markup:
 
 Menus:
   main:
-    - identifier: gallery
-      name: Gallery
-      title: Gallery
-      url: /gallery
+    - identifier: blog
+      name: Blog
+      title: Blog posts
+      url: /blogs/
       weight: 2
     #Dropdown menu
     # - identifier: dropdown
@@ -543,7 +543,7 @@ params:
   navbar:
     align: ms-auto # Left: ms-auto | center: mx-auto | right: me-auto | Default: ms-auto
     # brandLogo: "/logo.png" # Logo for the brand | default is the favicon variable
-    # showBrandLogo: false # Show brand logo in nav bar | default is true
+    showBrandLogo: false # Show brand logo in nav bar | default is true
     brandName: "Daniel Bowers" # Brand name for the brand | default is the title variable
     disableSearch: false
     # searchPlaceholder: "Search"
@@ -553,7 +553,7 @@ params:
     enableSeparator: false
     menus:
       disableAbout: false
-      disableExperience: false
+      disableExperience: true
       disableEducation: false
       disableProjects: false
       disableAchievements: false
@@ -566,7 +566,7 @@ params:
     title: "Daniel."
     subtitle: "Aspiring Data Analyst & AI Specialist"
     content: "Software Development graduate and current Data Analysis and AI student at Eastern College. I'm passionate about technology, problem-solving, and turning data into meaningful insights."
-    image: /images/me.png
+    image: /mysite/images/profile.jpg
     bottomImage:
       enable: true
     # roundImage: true # Make hero image circular | default false
@@ -607,7 +607,7 @@ params:
 
   # Experience
   experience:
-    enable: true
+    enable: false
     # title: "Custom Name"
     items:
       - company: "Facebook"
@@ -688,45 +688,26 @@ params:
   # Education
   education:
     enable: true
-    # title: "Custom Name"
     index: false
     items:
-      - title: "Master of Business Administration"
+      - title: "Data Analysis and AI Specialist"
         school:
-          name: "University of California, Berkeley"
-          url: "https://example.org"
-        date: "2013 - 2015"
-        GPA: "3.8 out of 5.0"
+          name: "Eastern College"
+          url: "https://www.easterncollege.ca/"
+        date: "2026 - Present"
         content: |-
-          Extracurricular Activities
-            - Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            - Tempora esse, eaque delectus nulla quo doloribus itaque expedita alias natus optio totam maxime nihil excepturi velit a animi laborum hic similique.
-      - title: "Bachelor of Science in Computer Science"
-        school:
-          name: "Massachusetts Institute of Technology"
-          url: "https://example.org"
-        date: "2009 - 2013"
-        GPA: "3.9 out of 5.0"
-        content: |-
-          I Publiced two papers in the ACM SIGCHI Conference on Artificial Intelligence.
-          - [Fast and Accurate Object Detection with a Single Convolutional Neural Network](https://example.com)
-          - Face mask detection using a single convolutional neural network.
+          Currently studying data analysis, SQL, database management, data science ethics, and artificial intelligence.
 
-          Extracurricular Activities
-            - Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            - Tempora esse, eaque delectus nulla quo doloribus itaque expedita alias natus optio totam maxime nihil excepturi velit a animi laborum hic similique.
-        featuredLink:
-          enable: true
-          name: "My academic record"
-          url: "https://example.com"
-      - title: "High School"
+      - title: "Software Development Diploma"
         school:
-          name: "Thomas Jefferson High School for Science and Technology."
-          url: "https://example.org"
-        GPA: "4.2 out of 5.0"
-        featuredLink:
-          enable: true
-          url: "https://example.com"
+          name: "Keyin College"
+          url: "https://keyin.com/"
+        date: "Graduated August 2025"
+        content: |-
+          - Full-stack software development
+          - JavaScript, React, Node.js, Java and Python
+          - MySQL, PostgreSQL and MongoDB
+          - AWS cloud computing and DevOps
 
   # Achievements
   achievements:
